@@ -38,8 +38,8 @@ If you use custom gtk config you can use `dev-env.bash` to automatically switch 
 Create a folder called `normal-env` and copy your `gtk.css` into it.<br>
 Like so:
 ```
-g3="$HOME/gtk-3.0"
-g4="$HOME/gtk-4.0"
+g3="$HOME/.config/gtk-3.0"
+g4="$HOME/.config/gtk-4.0"
 mkdir "$g3/normal-env" "$g4/normal-env"
 cp "$g3/gtk.css" "$g3/normal-env"
 cp "$g4/gtk.css" "$g4/normal-env"
