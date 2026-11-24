@@ -1,0 +1,37 @@
+@use "../_functions" as *;
+
+@define-color cs_switch_slider #{gtkalpha(gtk("window_fg_color"), 0.7)};
+@define-color cs_switch_slider_checked #{gtk("accent_fg_color")};
+@define-color cs_tooltip_bg #{gtk("accent_bg_color")};
+@define-color cs_tooltip_fg #{gtk("accent_fg_color")};
+@define-color cs_tooltip_border #{gtkalpha(currentcolor, 0.1)};
+
+rubberband,
+.rubberband{
+	background-color: gtkalpha(gtk("accent_bg_color"), 0.1);
+	border: 1px solid gtkalpha(gtk("accent_bg_color"), 0.8);
+}
+
+tooltip{
+	color: gtk("cs_tooltip_fg");
+	background: gtk("cs_tooltip_bg");
+	border-color: gtk("cs_tooltip_border");
+	
+	& *{
+		color: gtk("cs_tooltip_fg");
+	}
+}
+
+switch{
+	& slider{
+		background-color: gtk("cs_switch_slider");
+	}
+	&:checked slider{
+		background-color: gtk("cs_switch_slider_checked")
+	}
+
+	&:disabled slider{
+		opacity: 0.5;
+	}
+}
+

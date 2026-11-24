@@ -1,0 +1,14 @@
+@use "sass:string" as str;
+
+@function gtk($name){
+	@return str.unquote("@#{$name}");
+}
+
+@function gtkalpha($color, $alpha){
+	@return str.unquote("alpha(#{$color}, #{$alpha})");
+}
+
+@function gtkmix($c1, $c2, $amount){
+	@return str.unquote("mix(#{$c1}, #{$c2}, #{$amount})")
+}
+

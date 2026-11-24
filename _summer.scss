@@ -1,0 +1,31 @@
+@use "_functions" as *;
+
+@define-color red #c58687;
+@define-color orange #c69883;
+@define-color yellow #c4aa80;
+@define-color lime #abb182;
+@define-color green #91a77a;
+@define-color aqua #74a48b;
+@define-color skye #719f96;
+@define-color snow #7799a3;
+@define-color purple #a897b8;
+@define-color pink #c499b8;
+@define-color cherry #c29fb2;
+
+@define-color text #2b3034;
+@define-color subtext1 #455355;
+@define-color subtext0 #576869;
+@define-color overlay2 #707d76;
+@define-color overlay1 #829084;
+@define-color overlay0 #acb5a4;
+
+@define-color surface2 #ceccbd;
+@define-color surface1 #e6e1d3;
+@define-color surface0 #ede8dd;
+@define-color base #f5efe6;
+@define-color mantle #f2eae1;
+@define-color crust #e8ded5;
+
+@define-color accent #{gtk("lime")};
+@define-color accent_fg #{gtk("crust")};
+
