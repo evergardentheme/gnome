@@ -7,9 +7,6 @@ v="$1"
 t="$2"
 variant=""
 
-./build.bash
-echo ""
-
 # --
 
 function _install_note() {
@@ -45,6 +42,9 @@ if [[ "$v" == "-h" ]] || [[ "$v" == "--help" ]]; then
 	_usage
 	exit 0
 fi
+
+./build.bash
+echo ""
 
 # -- get variant
 
