@@ -1,5 +1,23 @@
 @use "../_summer";
+@use "../_functions" as *;
+@use "_main";
 
-@use "_color_define";
-@use "_fixes";
+// override sidebar shade because it's too dark for summer
+@define-color sidebar_shade_color #{gtk("surface2")};
+.sidebar-pane,
+.content-pane{
+	box-shadow: -1px 0 gtk("sidebar_shade_color") inset;
+}
+
+// override link and app-version button colors since they are too bright
+link{
+	color: gtkshade(gtk("accent"), 0.8);
+}
+label.dimmed link{
+	color: gtkshade(gtk("accent"), 0.6);
+}
+
+button.app-version.text-button{
+	color: gtkshade(gtk("accent"), 0.8);
+}
 

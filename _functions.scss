@@ -9,6 +9,10 @@
 }
 
 @function gtkmix($c1, $c2, $amount){
-	@return str.unquote("mix(#{$c1}, #{$c2}, #{$amount})")
+	@return str.unquote("mix(#{$c1}, #{$c2}, #{$amount})");
+}
+
+@function gtkshade($color, $shade){
+	@return str.unquote("shade(#{$color}, #{$shade})");
 }
 
