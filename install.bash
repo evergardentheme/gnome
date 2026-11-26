@@ -67,7 +67,7 @@ fi
 
 type="all"
 if [[ "$t" == "libadwaita" ]]; then
-	type="libadw"
+	type="libadwaita"
 elif [[ "$t" == "adw-gtk3" ]]; then
 	type="adw-gtk3"
 elif [[ "$t" == "gnome-shell" ]]; then
