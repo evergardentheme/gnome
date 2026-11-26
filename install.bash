@@ -2,6 +2,8 @@
 
 ADW_INSTALL_DIR="$HOME/.config/gtk-4.0"
 ADW3_INSTALL_DIR="$HOME/.config/gtk-3.0"
+GS_INSTALL_DIR="$HOME/.themes"
+mkdir -p "$ADW_INSTALL_DIR" "$ADW3_INSTALL_DIR" "$GS_INSTALL_DIR"
 
 v="$1"
 t="$2"
@@ -36,6 +38,7 @@ function _usage() {
 	echo -e "\n${b}types:${r}"
 	echo -e "\tlibadwaita"
 	echo -e "\tadw-gtk3"
+	echo -e "\tgnome-shell"
 }
 
 if [[ "$v" == "-h" ]] || [[ "$v" == "--help" ]]; then
@@ -67,6 +70,8 @@ if [[ "$t" == "libadwaita" ]]; then
 	type="libadw"
 elif [[ "$t" == "adw-gtk3" ]]; then
 	type="adw-gtk3"
+elif [[ "$t" == "gnome-shell" ]]; then
+	type="gnome-shell"
 elif [[ ! -z "$t" ]]; then
 	_error "invalid type '$t'"
 fi
@@ -102,16 +107,30 @@ function _gtk_install() {
 	fi
 }
 
+function _shell_install() {
+	dir="$1"
+	variant="$2"
+	theme_dir="$dir/evergarden-$variant-shell"
+
+	_install_note "gnome-shell"
+	rm -rf "$theme_dir"
+	cp -r "build/$variant/gnome-shell" "$theme_dir"
+}
+
 case "$type" in
 	"all")
 		_gtk_install "$ADW_INSTALL_DIR" "libadwaita"
 		_gtk_install "$ADW3_INSTALL_DIR" "adw-gtk3"
+		_shell_install "$GS_INSTALL_DIR" "$variant"
 	;;
 	"libadwaita")
 		_gtk_install "$ADW_INSTALL_DIR" "libadwaita"
 	;;
 	"adw-gtk3")
 		_gtk_install "$ADW3_INSTALL_DIR" "adw-gtk3"
+	;;
+	"gnome-shell")
+		_shell_install "$GS_INSTALL_DIR" "$variant"
 	;;
 esac
 

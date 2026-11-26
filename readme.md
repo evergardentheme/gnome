@@ -8,8 +8,6 @@ Compatibility
 
 - Libadwaita
 - Adw-gtk3
-
-__To be added:__
 - Gnome Shell
 
 ---
@@ -20,6 +18,7 @@ Building
 __Dependencies:__
 
 - dart-sass
+- sassc (for gnome shell)
 - bash
 - adw-gtk3 (for gtk3 support)
  
