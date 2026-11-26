@@ -4,9 +4,13 @@
 
 // override sidebar shade because it's too dark for summer
 @define-color sidebar_shade_color #{gtk("surface2")};
-.sidebar-pane,
-.content-pane{
-	box-shadow: -1px 0 gtk("sidebar_shade_color") inset;
+.sidebar-pane{
+	&:dir(ltr){
+		box-shadow: -1px 0 gtk("sidebar_shade_color") inset;
+	}
+	&:dir(rtl){
+		box-shadow: 1px 0 gtk("sidebar_shade_color") inset;
+	}
 }
 
 // override link and app-version button colors since they are too bright
