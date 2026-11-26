@@ -69,8 +69,8 @@
 @define-color headerbar_fg_color #{gtk("text")};
 @define-color headerbar_border_color #{gtkalpha(gtk("base"), 0.7)};
 @define-color headerbar_backdrop_color #{gtk("window_bg_color")};
-@define-color headerbar_shade_color #{gtkalpha(gtk("crust"), 0.7)};
-@define-color headerbar_darker_shade_color #{gtkalpha(gtk("crust"), 0.7)};
+@define-color headerbar_shade_color transparent;
+@define-color headerbar_darker_shade_color transparent;
 @define-color sidebar_bg_color #{gtk("mantle")};
 @define-color sidebar_fg_color #{gtk("text")};
 @define-color sidebar_backdrop_color #{gtk("window_bg_color")};
@@ -79,9 +79,9 @@
 @define-color secondary_sidebar_fg_color #{gtk("sidebar_fg_color")};
 @define-color secondary_sidebar_backdrop_color #{gtk("sidebar_backdrop_color")};
 @define-color secondary_sidebar_shade_color #{gtk("sidebar_shade_color")};
-@define-color card_bg_color #{gtk("mantle")};
+@define-color card_bg_color #{gtk("surface0")};
 @define-color card_fg_color #{gtk("text")};
-@define-color card_shade_color #{gtkalpha(gtk("crust"), 0.7)};
+@define-color card_shade_color #{gtkalpha(gtk("crust"), 0.1)};
 @define-color dialog_bg_color #{gtk("mantle")};
 @define-color dialog_fg_color #{gtk("text")};
 @define-color popover_bg_color #{gtk("mantle")};
