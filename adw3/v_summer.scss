@@ -1,3 +1,10 @@
+@use "../_functions" as *;
 @use "../_summer";
 @use "_main";
+
+@define-color sidebar_shade_color #{gtk("surface2")};
+@define-color headerbar_shade_color #{gtk("surface2")};
+.sidebar{
+	border-color: gtk("sidebar_shade_color");
+}
 

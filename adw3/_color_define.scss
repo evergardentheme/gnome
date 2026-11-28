@@ -67,13 +67,13 @@
 @define-color view_fg_color #{gtk("text")};
 @define-color headerbar_bg_color #{gtk("mantle")};
 @define-color headerbar_fg_color #{gtk("text")};
-@define-color headerbar_border_color #{gtkalpha(gtk("base"), 0.7)};
-@define-color headerbar_backdrop_color #{gtk("window_bg_color")};
-@define-color headerbar_shade_color transparent;
+@define-color headerbar_border_color #{gtkalpha(gtk("text"), 0.1)};
+@define-color headerbar_backdrop_color #{gtkmix(gtk("headerbar_bg_color"), gtk("window_bg_color"), 0.3)};
+@define-color headerbar_shade_color #{gtkalpha(#000, 0.3)};
 @define-color headerbar_darker_shade_color transparent;
 @define-color sidebar_bg_color #{gtk("mantle")};
 @define-color sidebar_fg_color #{gtk("text")};
-@define-color sidebar_backdrop_color #{gtk("window_bg_color")};
+@define-color sidebar_backdrop_color #{gtkmix(gtk("sidebar_bg_color"), gtk("window_bg_color"), 0.3)};
 @define-color sidebar_shade_color #{gtkalpha(gtk("crust"), 0.7)};
 @define-color secondary_sidebar_bg_color #{gtk("sidebar_bg_color")};
 @define-color secondary_sidebar_fg_color #{gtk("sidebar_fg_color")};
