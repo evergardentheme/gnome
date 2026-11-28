@@ -22,9 +22,13 @@ __Dependencies:__
 - bash
 - adw-gtk3 (for gtk3 support)
  
-```
+```bash
 ./build.bash # build the themes
 ./install.bash # build and install themes automatically, run with `-h` for usage
+
+# flatpak support
+flatpak --user override --filesystem=xdg-config/gtk-3.0
+flatpak --user override --filesystem=xdg-config/gtk-4.0
 ```
 
 ---
