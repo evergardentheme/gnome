@@ -8,3 +8,23 @@
 	border-color: gtk("sidebar_shade_color");
 }
 
+// override link colors since they are too bright
+.link,
+link{
+	color: gtkshade(gtk("accent"), 0.8);
+}
+
+label.dim-label{
+	& .link,
+	&.link,
+	& link{
+		color: gtkshade(gtk("accent"), 0.6);
+	}
+}
+
+// change selection color since it doesn't work well with links
+selection{
+	background-color: gtkalpha(gtk("accent"), 0.3);
+	color: gtkmix(gtk("accent"), gtk("text"), 0.65);
+}
+
