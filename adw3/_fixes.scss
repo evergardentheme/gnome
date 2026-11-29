@@ -35,3 +35,14 @@ switch{
 	}
 }
 
+.dialog-vbox buttonbox.dialog-action-area button.text-button{
+	color: gtk("text");
+
+	&.destructive-action{
+		color: gtk("destructive_color");
+	}
+	&.suggested-action{
+		color: gtk("accent");
+	}
+}
+
