@@ -76,7 +76,7 @@ on this project. See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 ### Thanks to <3
 
-- [Midnya](https://git.koi.rip/3spring)
+- [Cocoa](https://git.koi.rip/cocoa)
 - [Johanes Plenio](https://unsplash.com/photos/forest-heat-by-sunbeam-RwHv7LgeC7s)
   for the preview wallpaper
 
